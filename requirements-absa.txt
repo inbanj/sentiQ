@@ -1,0 +1,7 @@
+# Optional pretrained Hugging Face ABSA backend (yangheng/deberta-v3-base-absa-v1.1)
+# Install CPU-only PyTorch first to avoid multi-GB CUDA downloads:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-absa.txt
+transformers>=4.45.0
+sentencepiece>=0.2.0
+protobuf>=5.26.0

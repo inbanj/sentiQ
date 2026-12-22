@@ -1,3 +1,12 @@
 config.py
+.env
+.venv/
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/nltk_data/
+.pytest_cache/
